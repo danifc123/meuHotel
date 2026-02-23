@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "432v5nBNp3I=",
+  "success": true,
+  "projectFilePath": "D:\\ESTUDOS\\PROJETOS\\meuHotel\\meuHotelAPI\\meuHotelAPI.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\danie\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.10\\microsoft.aspnetcore.openapi.9.0.10.nupkg.sha512",
+    "C:\\Users\\danie\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512"
+  ],
+  "logs": []
+}

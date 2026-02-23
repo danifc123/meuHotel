@@ -1,0 +1,6 @@
+@meuHotelAPI_HostAddress = http://localhost:5089
+
+GET {{meuHotelAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
