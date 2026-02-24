@@ -33,6 +33,16 @@
             "related": ".pdb;.xml"
           }
         }
+      },
+      "Controller/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v9.0",
+        "compile": {
+          "bin/placeholder/Controller.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/Controller.dll": {}
+        }
       }
     }
   },
@@ -67,10 +77,16 @@
         "microsoft.openapi.1.6.17.nupkg.sha512",
         "microsoft.openapi.nuspec"
       ]
+    },
+    "Controller/1.0.0": {
+      "type": "project",
+      "path": "../Controller/Controller.csproj",
+      "msbuildProject": "../Controller/Controller.csproj"
     }
   },
   "projectFileDependencyGroups": {
     "net9.0": [
+      "Controller >= 1.0.0",
       "Microsoft.AspNetCore.OpenApi >= 9.0.10"
     ]
   },
@@ -105,7 +121,11 @@
       "frameworks": {
         "net9.0": {
           "targetAlias": "net9.0",
-          "projectReferences": {}
+          "projectReferences": {
+            "D:\\ESTUDOS\\PROJETOS\\meuHotel\\Controller\\Controller.csproj": {
+              "projectPath": "D:\\ESTUDOS\\PROJETOS\\meuHotel\\Controller\\Controller.csproj"
+            }
+          }
         }
       },
       "warningProperties": {
