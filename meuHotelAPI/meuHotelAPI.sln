@@ -11,8 +11,6 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Model", "..\Model\Model.csp
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Service", "..\Service\Service.csproj", "{C8B05FF1-2CFE-4AD8-BA68-6CE6659AF28E}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Controller", "..\Controller\Controller.csproj", "{001E8D26-155E-4F55-A999-562D74DD360D}"
-EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -35,10 +33,6 @@ Global
 		{C8B05FF1-2CFE-4AD8-BA68-6CE6659AF28E}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{C8B05FF1-2CFE-4AD8-BA68-6CE6659AF28E}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{C8B05FF1-2CFE-4AD8-BA68-6CE6659AF28E}.Release|Any CPU.Build.0 = Release|Any CPU
-		{001E8D26-155E-4F55-A999-562D74DD360D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{001E8D26-155E-4F55-A999-562D74DD360D}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{001E8D26-155E-4F55-A999-562D74DD360D}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{001E8D26-155E-4F55-A999-562D74DD360D}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

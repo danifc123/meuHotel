@@ -4,14 +4,96 @@
     "D:\\ESTUDOS\\PROJETOS\\meuHotel\\meuHotelAPI\\meuHotelAPI.csproj": {}
   },
   "projects": {
-    "D:\\ESTUDOS\\PROJETOS\\meuHotel\\Controller\\Controller.csproj": {
+    "D:\\ESTUDOS\\PROJETOS\\meuHotel\\meuHotelAPI\\meuHotelAPI.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\ESTUDOS\\PROJETOS\\meuHotel\\Controller\\Controller.csproj",
-        "projectName": "Controller",
-        "projectPath": "D:\\ESTUDOS\\PROJETOS\\meuHotel\\Controller\\Controller.csproj",
+        "projectUniqueName": "D:\\ESTUDOS\\PROJETOS\\meuHotel\\meuHotelAPI\\meuHotelAPI.csproj",
+        "projectName": "meuHotelAPI",
+        "projectPath": "D:\\ESTUDOS\\PROJETOS\\meuHotel\\meuHotelAPI\\meuHotelAPI.csproj",
         "packagesPath": "C:\\Users\\danie\\.nuget\\packages\\",
-        "outputPath": "D:\\ESTUDOS\\PROJETOS\\meuHotel\\Controller\\obj\\",
+        "outputPath": "D:\\ESTUDOS\\PROJETOS\\meuHotel\\meuHotelAPI\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\danie\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "D:\\ESTUDOS\\PROJETOS\\meuHotel\\Service\\Service.csproj": {
+                "projectPath": "D:\\ESTUDOS\\PROJETOS\\meuHotel\\Service\\Service.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "Microsoft.AspNetCore.Authentication.JwtBearer": {
+              "target": "Package",
+              "version": "[9.0.13, )"
+            },
+            "Microsoft.AspNetCore.OpenApi": {
+              "target": "Package",
+              "version": "[9.0.10, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.306/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\ESTUDOS\\PROJETOS\\meuHotel\\Model\\Model.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\ESTUDOS\\PROJETOS\\meuHotel\\Model\\Model.csproj",
+        "projectName": "Model",
+        "projectPath": "D:\\ESTUDOS\\PROJETOS\\meuHotel\\Model\\Model.csproj",
+        "packagesPath": "C:\\Users\\danie\\.nuget\\packages\\",
+        "outputPath": "D:\\ESTUDOS\\PROJETOS\\meuHotel\\Model\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -69,14 +151,14 @@
         }
       }
     },
-    "D:\\ESTUDOS\\PROJETOS\\meuHotel\\meuHotelAPI\\meuHotelAPI.csproj": {
+    "D:\\ESTUDOS\\PROJETOS\\meuHotel\\Repository\\Repository.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\ESTUDOS\\PROJETOS\\meuHotel\\meuHotelAPI\\meuHotelAPI.csproj",
-        "projectName": "meuHotelAPI",
-        "projectPath": "D:\\ESTUDOS\\PROJETOS\\meuHotel\\meuHotelAPI\\meuHotelAPI.csproj",
+        "projectUniqueName": "D:\\ESTUDOS\\PROJETOS\\meuHotel\\Repository\\Repository.csproj",
+        "projectName": "Repository",
+        "projectPath": "D:\\ESTUDOS\\PROJETOS\\meuHotel\\Repository\\Repository.csproj",
         "packagesPath": "C:\\Users\\danie\\.nuget\\packages\\",
-        "outputPath": "D:\\ESTUDOS\\PROJETOS\\meuHotel\\meuHotelAPI\\obj\\",
+        "outputPath": "D:\\ESTUDOS\\PROJETOS\\meuHotel\\Repository\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -97,8 +179,8 @@
           "net9.0": {
             "targetAlias": "net9.0",
             "projectReferences": {
-              "D:\\ESTUDOS\\PROJETOS\\meuHotel\\Controller\\Controller.csproj": {
-                "projectPath": "D:\\ESTUDOS\\PROJETOS\\meuHotel\\Controller\\Controller.csproj"
+              "D:\\ESTUDOS\\PROJETOS\\meuHotel\\Model\\Model.csproj": {
+                "projectPath": "D:\\ESTUDOS\\PROJETOS\\meuHotel\\Model\\Model.csproj"
               }
             }
           }
@@ -119,9 +201,17 @@
         "net9.0": {
           "targetAlias": "net9.0",
           "dependencies": {
-            "Microsoft.AspNetCore.OpenApi": {
+            "Dapper": {
               "target": "Package",
-              "version": "[9.0.10, )"
+              "version": "[2.1.66, )"
+            },
+            "Microsoft.Extensions.Configuration.Abstractions": {
+              "target": "Package",
+              "version": "[9.*, )"
+            },
+            "Npgsql": {
+              "target": "Package",
+              "version": "[9.0.3, )"
             }
           },
           "imports": [
@@ -136,9 +226,84 @@
           "assetTargetFallback": true,
           "warn": true,
           "frameworkReferences": {
-            "Microsoft.AspNetCore.App": {
-              "privateAssets": "none"
-            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.306/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\ESTUDOS\\PROJETOS\\meuHotel\\Service\\Service.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\ESTUDOS\\PROJETOS\\meuHotel\\Service\\Service.csproj",
+        "projectName": "Service",
+        "projectPath": "D:\\ESTUDOS\\PROJETOS\\meuHotel\\Service\\Service.csproj",
+        "packagesPath": "C:\\Users\\danie\\.nuget\\packages\\",
+        "outputPath": "D:\\ESTUDOS\\PROJETOS\\meuHotel\\Service\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\danie\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "D:\\ESTUDOS\\PROJETOS\\meuHotel\\Model\\Model.csproj": {
+                "projectPath": "D:\\ESTUDOS\\PROJETOS\\meuHotel\\Model\\Model.csproj"
+              },
+              "D:\\ESTUDOS\\PROJETOS\\meuHotel\\Repository\\Repository.csproj": {
+                "projectPath": "D:\\ESTUDOS\\PROJETOS\\meuHotel\\Repository\\Repository.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "Microsoft.AspNetCore.Authentication.JwtBearer": {
+              "target": "Package",
+              "version": "[9.0.13, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
             "Microsoft.NETCore.App": {
               "privateAssets": "all"
             }
